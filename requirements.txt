@@ -1,7 +1,7 @@
 flake8==5.0.4
 mccabe==0.7.0
 pyaes==1.6.1
-pyasn1==0.4.8
+pyasn1==0.6.3
 pycodestyle==2.9.1
 pyflakes==2.5.0
 rsa==4.9
